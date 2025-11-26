@@ -3,96 +3,114 @@
     "customerName": "Jai",
     "customerId": 123,
     "transactions": [
-      { "id": "0001", "date": "10-06-2025", "amount": 100 },
+      { "id": "0001", "date": "10-02-2025", "amount": 100.50 },
+      { "id": "0022", "date": "10-03-2025", "amount": 500.49 },
       { "id": "0002", "date": "08-05-2025", "amount": 150 },
-      { "id": "0003", "date": "07-11-2025", "amount": 70 }
+      { "id": "0003", "date": "07-08-2025", "amount": 70 },
+      { "id": "0043", "date": "10-11-2025", "amount": 120.66 },
+      { "id": "0012", "date": "09-10-2025", "amount": 180 }
     ]
   },
   {
     "customerName": "Aarav",
     "customerId": 456,
     "transactions": [
-      { "id": "1001", "date": "10-10-2025", "amount": 90 },
-      { "id": "1002", "date": "05-10-2025", "amount": 120 },
-      { "id": "1003", "date": "01-10-2025", "amount": 310 },
-      { "id": "1004", "date": "28-09-2025", "amount": 450 }
+      { "id": "1001", "date": "10-01-2025", "amount": 90 },
+      { "id": "1002", "date": "05-04-2025", "amount": 120 },
+      { "id": "1003", "date": "01-07-2025", "amount": 310 },
+      { "id": "1004", "date": "28-12-2024", "amount": 450.23 },
+      { "id": "1005", "date": "10-03-2025", "amount": 200 },
+      { "id": "1006", "date": "12-07-2025", "amount": 260.54 }
     ]
   },
   {
     "customerName": "Nisha",
     "customerId": 789,
     "transactions": [
-      { "id": "2001", "date": "15-11-2025", "amount": 60 },
-      { "id": "2002", "date": "12-11-2025", "amount": 180 },
-      { "id": "2003", "date": "10-11-2025", "amount": 220 }
+      { "id": "2001", "date": "15-01-2025", "amount": 60 },
+      { "id": "2002", "date": "12-05-2025", "amount": 180 },
+      { "id": "2003", "date": "10-02-2025", "amount": 220.56 },
+      { "id": "2004", "date": "20-04-2025", "amount": 190 },
+      { "id": "2005", "date": "25-10-2025", "amount": 210.32 }
     ]
   },
   {
     "customerName": "Rohan",
     "customerId": 321,
     "transactions": [
-      { "id": "3001", "date": "14-10-2025", "amount": 500 },
-      { "id": "3002", "date": "07-10-2025", "amount": 240 },
-      { "id": "3003", "date": "02-10-2025", "amount": 330 },
-      { "id": "3004", "date": "29-09-2025", "amount": 120 }
+      { "id": "3001", "date": "14-01-2025", "amount": 500 },
+      { "id": "3002", "date": "07-04-2025", "amount": 240 },
+      { "id": "3003", "date": "02-02-2025", "amount": 330.77 },
+      { "id": "3004", "date": "29-12-2024", "amount": 120 },
+      { "id": "3005", "date": "05-06-2025", "amount": 130.99 },
+      { "id": "3006", "date": "14-11-2025", "amount": 275 }
     ]
   },
   {
     "customerName": "Sana",
     "customerId": 654,
     "transactions": [
-      { "id": "4001", "date": "20-11-2025", "amount": 75 },
-      { "id": "4002", "date": "19-11-2025", "amount": 95 },
-      { "id": "4003", "date": "18-11-2025", "amount": 130 },
-      { "id": "4004", "date": "15-11-2025", "amount": 260 }
+      { "id": "4001", "date": "20-02-2025", "amount": 75 },
+      { "id": "4002", "date": "19-08-2025", "amount": 95 },
+      { "id": "4003", "date": "18-09-2025", "amount": 130.23 },
+      { "id": "4004", "date": "15-02-2025", "amount": 260 },
+      { "id": "4005", "date": "02-11-2025", "amount": 300.10 }
     ]
   },
   {
     "customerName": "Kabir",
     "customerId": 912,
     "transactions": [
-      { "id": "5001", "date": "22-10-2025", "amount": 140 },
-      { "id": "5002", "date": "18-10-2025", "amount": 215 },
-      { "id": "5003", "date": "10-10-2025", "amount": 350 }
+      { "id": "5001", "date": "22-04-2025", "amount": 140 },
+      { "id": "5002", "date": "18-11-2025", "amount": 215 },
+      { "id": "5003", "date": "10-01-2025", "amount": 350.29 },
+      { "id": "5004", "date": "18-03-2025", "amount": 160 },
+      { "id": "5005", "date": "09-09-2025", "amount": 210 }
     ]
   },
   {
     "customerName": "Meera",
     "customerId": 145,
     "transactions": [
-      { "id": "6001", "date": "05-11-2025", "amount": 110 },
-      { "id": "6002", "date": "03-11-2025", "amount": 135 },
-      { "id": "6003", "date": "01-11-2025", "amount": 290 },
-      { "id": "6004", "date": "28-10-2025", "amount": 410 }
+      { "id": "6001", "date": "05-02-2025", "amount": 110 },
+      { "id": "6002", "date": "03-04-2025", "amount": 135 },
+      { "id": "6003", "date": "01-06-2025", "amount": 290.42 },
+      { "id": "6004", "date": "28-01-2025", "amount": 410 },
+      { "id": "6005", "date": "21-09-2025", "amount": 195 }
     ]
   },
   {
     "customerName": "Dev",
     "customerId": 278,
     "transactions": [
-      { "id": "7001", "date": "09-10-2025", "amount": 70 },
-      { "id": "7002", "date": "05-10-2025", "amount": 180 },
-      { "id": "7003", "date": "02-10-2025", "amount": 220 }
+      { "id": "7001", "date": "09-06-2025", "amount": 70 },
+      { "id": "7002", "date": "05-05-2025", "amount": 180.54 },
+      { "id": "7003", "date": "02-07-2025", "amount": 220 },
+      { "id": "7004", "date": "30-05-2025", "amount": 260 }
     ]
   },
   {
     "customerName": "Riya",
     "customerId": 334,
     "transactions": [
-      { "id": "8001", "date": "18-11-2025", "amount": 95 },
-      { "id": "8002", "date": "16-11-2025", "amount": 125 },
-      { "id": "8003", "date": "14-11-2025", "amount": 280 },
-      { "id": "8004", "date": "11-11-2025", "amount": 330 }
+      { "id": "8001", "date": "18-02-2025", "amount": 95 },
+      { "id": "8002", "date": "16-05-2025", "amount": 125 },
+      { "id": "8003", "date": "14-01-2025", "amount": 280 },
+      { "id": "8004", "date": "11-08-2025", "amount": 330.56 },
+      { "id": "8005", "date": "07-07-2025", "amount": 180.78 },
+      { "id": "8006", "date": "19-11-2025", "amount": 230 }
     ]
   },
   {
     "customerName": "Vikram",
     "customerId": 556,
     "transactions": [
-      { "id": "9001", "date": "22-09-2025", "amount": 500 },
-      { "id": "9002", "date": "19-09-2025", "amount": 240 },
-      { "id": "9003", "date": "15-09-2025", "amount": 150 },
-      { "id": "9004", "date": "10-09-2025", "amount": 200 }
+      { "id": "9001", "date": "22-12-2024", "amount": 500 },
+      { "id": "9002", "date": "19-11-2024", "amount": 240 },
+      { "id": "9003", "date": "15-01-2025", "amount": 150 },
+      { "id": "9004", "date": "10-07-2025", "amount": 200.87 },
+      { "id": "9005", "date": "03-04-2025", "amount": 260.32 },
+      { "id": "9006", "date": "27-10-2025", "amount": 330 }
     ]
   },
   {
@@ -100,18 +118,160 @@
     "customerId": 887,
     "transactions": [
       { "id": "1101", "date": "25-10-2025", "amount": 145 },
-      { "id": "1102", "date": "22-10-2025", "amount": 165 },
-      { "id": "1103", "date": "20-10-2025", "amount": 215 }
+      { "id": "1102", "date": "22-11-2025", "amount": 165 },
+      { "id": "1103", "date": "20-05-2025", "amount": 215.77 },
+      { "id": "1104", "date": "16-03-2025", "amount": 175 }
     ]
   },
   {
     "customerName": "Karan",
     "customerId": 998,
     "transactions": [
-      { "id": "1201", "date": "12-11-2025", "amount": 180 },
-      { "id": "1202", "date": "10-11-2025", "amount": 220 },
-      { "id": "1203", "date": "08-11-2025", "amount": 300 },
-      { "id": "1204", "date": "05-11-2025", "amount": 450 }
+      { "id": "1201", "date": "12-02-2025", "amount": 180 },
+      { "id": "1201", "date": "12-04-2025", "amount": 140 },
+      { "id": "1201", "date": "12-01-2025", "amount": 110 },
+      { "id": "1201", "date": "12-05-2025", "amount": 190.87 },
+      { "id": "1202", "date": "10-09-2025", "amount": 220.49 },
+      { "id": "1203", "date": "08-10-2025", "amount": 300 },
+      { "id": "1204", "date": "05-11-2025", "amount": 450 },
+      { "id": "1205", "date": "11-06-2025", "amount": 290 }
+    ]
+  },
+  {
+    "customerName": "Ishaan",
+    "customerId": 201,
+    "transactions": [
+      { "id": "1301", "date": "03-02-2025", "amount": 120 },
+      { "id": "1302", "date": "29-01-2025", "amount": 240 },
+      { "id": "1303", "date": "03-11-2025", "amount": 310 },
+      { "id": "1304", "date": "09-09-2025", "amount": 200 }
+    ]
+  },
+  {
+    "customerName": "Tanvi",
+    "customerId": 202,
+    "transactions": [
+      { "id": "1401", "date": "16-02-2025", "amount": 180 },
+      { "id": "1402", "date": "15-01-2025", "amount": 135 },
+      { "id": "1403", "date": "10-11-2025", "amount": 260 },
+      { "id": "1404", "date": "22-05-2025", "amount": 240 },
+      { "id": "1404", "date": "22-06-2025", "amount": 210.67 },
+      { "id": "1404", "date": "22-08-2025", "amount": 340 }
+    ]
+  },
+  {
+    "customerName": "Arjun",
+    "customerId": 203,
+    "transactions": [
+      { "id": "1501", "date": "11-02-2025", "amount": 90 },
+      { "id": "1502", "date": "05-11-2025", "amount": 190 },
+      { "id": "1503", "date": "04-12-2024", "amount": 350 },
+      { "id": "1504", "date": "13-03-2025", "amount": 260.40 },
+      { "id": "1505", "date": "08-08-2025", "amount": 300 }
+    ]
+  },
+  {
+    "customerName": "Priya",
+    "customerId": 204,
+    "transactions": [
+      { "id": "1601", "date": "14-01-2025", "amount": 230 },
+      { "id": "1602", "date": "12-11-2025", "amount": 310 },
+      { "id": "1603", "date": "28-12-2024", "amount": 120 },
+      { "id": "1604", "date": "06-04-2025", "amount": 210.98 },
+      { "id": "1604", "date": "06-07-2025", "amount": 270 },
+      { "id": "1604", "date": "06-10-2025", "amount": 290 }
+    ]
+  },
+  {
+    "customerName": "Neeraj",
+    "customerId": 205,
+    "transactions": [
+      { "id": "1701", "date": "01-02-2025", "amount": 260 },
+      { "id": "1702", "date": "28-01-2025", "amount": 180 },
+      { "id": "1703", "date": "14-12-2024", "amount": 350.61 },
+      { "id": "1704", "date": "29-11-2025", "amount": 260 }
+    ]
+  },
+  {
+    "customerName": "Simran",
+    "customerId": 206,
+    "transactions": [
+      { "id": "1801", "date": "21-09-2025", "amount": 115 },
+      { "id": "1802", "date": "20-10-2025", "amount": 165 },
+      { "id": "1803", "date": "15-11-2025", "amount": 225 },
+      { "id": "1804", "date": "17-06-2025", "amount": 320.54 }
+    ]
+  },
+  {
+    "customerName": "Yash",
+    "customerId": 207,
+    "transactions": [
+      { "id": "1901", "date": "22-01-2025", "amount": 310 },
+      { "id": "1902", "date": "18-01-2025", "amount": 220 },
+      { "id": "1903", "date": "06-01-2025", "amount": 150 },
+      { "id": "1904", "date": "23-07-2025", "amount": 140.67 }
+    ]
+  },
+  {
+    "customerName": "Aditi",
+    "customerId": 208,
+    "transactions": [
+      { "id": "2001", "date": "05-02-2025", "amount": 170 },
+      { "id": "2002", "date": "04-02-2025", "amount": 260 },
+      { "id": "2003", "date": "01-01-2025", "amount": 410 },
+      { "id": "2004", "date": "01-09-2025", "amount": 310 }
+    ]
+  },
+  {
+    "customerName": "Harsh",
+    "customerId": 209,
+    "transactions": [
+      { "id": "2101", "date": "17-02-2025", "amount": 105 },
+      { "id": "2102", "date": "10-02-2025", "amount": 305 },
+      { "id": "2103", "date": "08-12-2024", "amount": 150 },
+      { "id": "2104", "date": "04-05-2025", "amount": 200 }
+    ]
+  },
+  {
+    "customerName": "Shruti",
+    "customerId": 210,
+    "transactions": [
+      { "id": "2201", "date": "19-10-2025", "amount": 280 },
+      { "id": "2202", "date": "18-11-2025", "amount": 200.56 },
+      { "id": "2203", "date": "12-01-2025", "amount": 153 },
+      { "id": "2204", "date": "09-03-2025", "amount": 187.87 },
+      { "id": "2204", "date": "09-06-2025", "amount": 125 },
+      { "id": "2204", "date": "09-07-2025", "amount": 199.32 }
+    ]
+  },
+  {
+    "customerName": "Virat",
+    "customerId": 211,
+    "transactions": [
+      { "id": "2301", "date": "20-01-2025", "amount": 260.50 },
+      { "id": "2302", "date": "11-04-2025", "amount": 410.60 },
+      { "id": "2303", "date": "01-11-2025", "amount": 135 },
+      { "id": "2304", "date": "30-08-2025", "amount": 260 }
+    ]
+  },
+  {
+    "customerName": "Rekha",
+    "customerId": 212,
+    "transactions": [
+      { "id": "2401", "date": "10-02-2025", "amount": 75 },
+      { "id": "2402", "date": "07-04-2025", "amount": 165 },
+      { "id": "2403", "date": "04-01-2025", "amount": 310 },
+      { "id": "2404", "date": "12-06-2025", "amount": 205 }
+    ]
+  },
+  {
+    "customerName": "Sai",
+    "customerId": 213,
+    "transactions": [
+      { "id": "2501", "date": "15-02-2025", "amount": 130 },
+      { "id": "2502", "date": "12-01-2025", "amount": 200.40 },
+      { "id": "2503", "date": "10-12-2024", "amount": 320 },
+      { "id": "2504", "date": "18-04-2025", "amount": 230.65 }
     ]
   }
 ]

@@ -1,0 +1,133 @@
+/* Page Wrapper */
+.rewards-container {
+  max-width: 1000px;
+  margin: 10px auto;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  color: #1f2933;
+}
+
+.rewards-title {
+ text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+  color: #1e3a8a;   /* deep muted blue */
+  margin-bottom: 40px;
+  letter-spacing: 0.4px;
+}
+
+/* Month Navigation */
+.month-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 15px 0;
+}
+
+.month-controls span {
+  font-size: 16px;
+  font-weight: 500;
+  color: #475569;
+}
+
+.month-controls button {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background 0.2s ease;
+}
+
+.month-controls button:hover {
+  background: #e2e8f0;
+}
+
+.month-controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.table-wrapper {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+/* Table */
+.rewards-table {
+  width: 100%;
+  min-width: 100%;
+  max-width: 100%;
+  border-collapse: collapse;
+}
+
+.rewards-table thead { 
+  background: #1e293b;
+  color: white;
+}
+
+.rewards-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.rewards-table th {
+  padding: 14px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+.rewards-table td {
+  padding: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.rewards-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Customer Name */
+.rewards-table td:first-child {
+  font-weight: 600;
+}
+
+/* Total column */
+.total-cell {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.pagination-container {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  margin-top: 22px;
+  gap: 16px;
+}
+
+.pagination-container span {
+  font-weight: 500;
+  color: #475569;
+}
+
+.pagination-container button {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pagination-container button:hover {
+  background: #e2e8f0;
+}
+
+.pagination-container button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

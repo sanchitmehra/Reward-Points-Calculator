@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import './App.css';
-import { TransactionsTable } from './components/TransactionsTable';
+import { TransactionsTable } from './rewards/components/TransactionsTable/TransactionsTable';
 
 function App() {
   return (
